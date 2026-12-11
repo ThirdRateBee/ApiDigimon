@@ -1,0 +1,16 @@
+C:\Users\erik.lindberg6\Documents\Programering-2\ApiDigimon\ApiDigimon\bin\Debug\net11.0\ApiDigimon.exe
+C:\Users\erik.lindberg6\Documents\Programering-2\ApiDigimon\ApiDigimon\bin\Debug\net11.0\ApiDigimon.deps.json
+C:\Users\erik.lindberg6\Documents\Programering-2\ApiDigimon\ApiDigimon\bin\Debug\net11.0\ApiDigimon.runtimeconfig.json
+C:\Users\erik.lindberg6\Documents\Programering-2\ApiDigimon\ApiDigimon\bin\Debug\net11.0\ApiDigimon.runtimeconfig.dev.json
+C:\Users\erik.lindberg6\Documents\Programering-2\ApiDigimon\ApiDigimon\bin\Debug\net11.0\ApiDigimon.dll
+C:\Users\erik.lindberg6\Documents\Programering-2\ApiDigimon\ApiDigimon\bin\Debug\net11.0\ApiDigimon.pdb
+C:\Users\erik.lindberg6\Documents\Programering-2\ApiDigimon\ApiDigimon\obj\Debug\net11.0\ApiDigimon.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\erik.lindberg6\Documents\Programering-2\ApiDigimon\ApiDigimon\obj\Debug\net11.0\ApiDigimon.AssemblyInfoInputs.cache
+C:\Users\erik.lindberg6\Documents\Programering-2\ApiDigimon\ApiDigimon\obj\Debug\net11.0\ApiDigimon.AssemblyInfo.cs
+C:\Users\erik.lindberg6\Documents\Programering-2\ApiDigimon\ApiDigimon\obj\Debug\net11.0\ApiDigimon.csproj.CoreCompileInputs.cache
+C:\Users\erik.lindberg6\Documents\Programering-2\ApiDigimon\ApiDigimon\obj\Debug\net11.0\ApiDigimon.dll
+C:\Users\erik.lindberg6\Documents\Programering-2\ApiDigimon\ApiDigimon\obj\Debug\net11.0\refint\ApiDigimon.dll
+C:\Users\erik.lindberg6\Documents\Programering-2\ApiDigimon\ApiDigimon\obj\Debug\net11.0\ApiDigimon.pdb
+C:\Users\erik.lindberg6\Documents\Programering-2\ApiDigimon\ApiDigimon\obj\Debug\net11.0\ApiDigimon.genruntimeconfig.cache
+C:\Users\erik.lindberg6\Documents\Programering-2\ApiDigimon\ApiDigimon\obj\Debug\net11.0\ref\ApiDigimon.dll
+C:\Users\erik.lindberg6\Documents\Programering-2\ApiDigimon\ApiDigimon\obj\Debug\net11.0\ApiDigimon.csproj.Up2Date
