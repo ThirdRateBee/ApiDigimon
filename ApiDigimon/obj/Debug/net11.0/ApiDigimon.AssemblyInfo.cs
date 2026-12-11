@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ApiDigimon")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1d4f80955fa3e954abd06293b3814bb9b8b9cdfb")]
 [assembly: System.Reflection.AssemblyProductAttribute("ApiDigimon")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ApiDigimon")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

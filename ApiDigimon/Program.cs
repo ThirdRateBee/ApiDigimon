@@ -6,10 +6,6 @@ client.BaseAddress = new Uri("https://digi-api.com/api/v1/");
 HttpResponseMessage result = client.GetAsync("digimon/169").Result;
 Digimon Test = JsonSerializer.Deserialize<Digimon>(result.Content.ReadAsStringAsync().Result);
 
-JsonContent jsonBody = JsonContent.Create<Digimon>(Test);
-// HttpResponseMessage result = client.PostAsync("digimon/169", jsonBody).Result;
-
-
 if (result.StatusCode == System.Net.HttpStatusCode.NotFound)
 {
     Console.WriteLine("Not found!");

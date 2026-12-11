@@ -14,3 +14,4 @@ C:\Users\erik.lindberg6\Documents\Programering-2\ApiDigimon\ApiDigimon\obj\Debug
 C:\Users\erik.lindberg6\Documents\Programering-2\ApiDigimon\ApiDigimon\obj\Debug\net11.0\ApiDigimon.genruntimeconfig.cache
 C:\Users\erik.lindberg6\Documents\Programering-2\ApiDigimon\ApiDigimon\obj\Debug\net11.0\ref\ApiDigimon.dll
 C:\Users\erik.lindberg6\Documents\Programering-2\ApiDigimon\ApiDigimon\obj\Debug\net11.0\ApiDigimon.csproj.Up2Date
+C:\Users\erik.lindberg6\Documents\Programering-2\ApiDigimon\ApiDigimon\obj\Debug\net11.0\ApiDigimon.sourcelink.json
